@@ -1,0 +1,17 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0F172A; --surface: #1E293B; --primary: #3B82F6;
+  --accent: #06B6D4; --txt: #F8FAFC; --txt-dim: #94A3B8; --border: #334155;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Tajawal','Cairo',sans-serif; background:var(--bg); color:var(--txt); direction:rtl; }
+::-webkit-scrollbar { width:6px; }
+::-webkit-scrollbar-track { background:var(--surface); }
+::-webkit-scrollbar-thumb { background:var(--border); border-radius:3px; }
+::-webkit-scrollbar-thumb:hover { background:var(--primary); }
+.glow { text-shadow:0 0 10px rgba(59,130,246,0.5); }
+.glow-box { box-shadow:0 0 20px rgba(59,130,246,0.2); }
