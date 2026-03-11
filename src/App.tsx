@@ -4,6 +4,7 @@ import { useAuth } from "./context/LocalAuthContext";
 
 import StunningLandingPage from "./pages/StunningLandingPage";
 import SuperLandingPage from "./pages/SuperLandingPage";
+import UltimateLandingPage from "./pages/UltimateLandingPage";
 import DemoLandingPage from "./pages/DemoLandingPage";
 import DashboardPage from "./pages/DashboardPage";
 import FactoryMaintenancePage from "./pages/FactoryMaintenancePage";
@@ -56,7 +57,7 @@ export default function App() {
   return (
     <AuthProvider>
       <Routes>
-        <Route path="/" element={<SuperLandingPage/>}/>
+        <Route path="/" element={<UltimateLandingPage/>}/>
         <Route path="/demo" element={<DemoLandingPage/>}/>
         <Route path="/dashboard" element={
           <ProtectedRoute>
